@@ -1,8 +1,7 @@
-.gradle
+# Gradle
+.gradle/
 **/build/
-!src/**/build/
-
-# Ignore Gradle GUI config
+!**/src/**/build/
 gradle-app.setting
 
 # Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
@@ -14,8 +13,21 @@ gradle-app.setting
 # Cache of project
 .gradletasknamecache
 
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Minecraft development
+run/
+logs/
+
+# Operating System
+.DS_Store
+Thumbs.db
