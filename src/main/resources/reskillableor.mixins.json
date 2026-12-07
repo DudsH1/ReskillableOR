@@ -1,0 +1,17 @@
+
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.reskillableor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SkillModelMixin",
+    "ConfigurationMixin"
+  ],
+  "client": [
+    "TooltipLabelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

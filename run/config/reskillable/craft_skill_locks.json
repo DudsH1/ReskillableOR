@@ -1,0 +1,13 @@
+{
+  "craftSkillLocks": {
+    "minecraft:crafting_table": {
+      "all": [
+        "gathering:1"
+      ],
+      "any": [
+        "defense:15",
+        "mining:15"
+      ]
+    }
+  }
+}

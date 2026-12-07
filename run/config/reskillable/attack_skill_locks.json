@@ -1,0 +1,18 @@
+
+{
+  "attackSkillLocks": {
+    "minecraft:zombie": {
+      "all": [
+        "gathering:15"
+      ],
+      "any": [
+        "defense:15",
+        "mining:15"
+      ]
+    },
+
+    "minecraft:skeleton": [
+      "attack:2"
+    ]
+  }
+}
